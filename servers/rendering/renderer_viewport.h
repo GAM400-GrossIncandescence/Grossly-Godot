@@ -220,6 +220,8 @@ public:
 	RID viewport_allocate();
 	void viewport_initialize(RID p_rid);
 
+	void viewport_draw(RID p_viewport);
+
 #ifndef XR_DISABLED
 	void viewport_set_use_xr(RID p_viewport, bool p_use_xr);
 #endif // XR_DISABLED
