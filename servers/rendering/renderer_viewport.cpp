@@ -1002,6 +1002,7 @@ void RendererViewport::viewport_draw(RID p_viewport) {
 	Viewport *viewport = viewport_owner.get_or_null(p_viewport);
 	ERR_FAIL_NULL(viewport);
 	ERR_FAIL_COND(!viewport->scenario.is_valid());
+	RSG::utilities->update_dirty_resources();
 	_draw_viewport(viewport);
 }
 
