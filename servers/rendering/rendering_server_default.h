@@ -739,6 +739,8 @@ public:
 
 	FUNC4(viewport_set_size, RID, int, int, int)
 
+	FUNC1(viewport_draw, RID)
+
 	FUNC2(viewport_set_active, RID, bool)
 	FUNC2(viewport_set_parent_viewport, RID, RID)
 
